@@ -100,5 +100,9 @@
     <color name="order_stepper_background">#FAF9F9</color>
     <color name="order_item_quantity_background">#F2F4F7</color>
     <color name="product_details_background">#FFFFFF</color>
+    <color name="main_color_gold2">#20F38E26</color>
+    <color name="colorPrimary">#ff8340</color>
+    <color name="background">#F5F5F5</color>
+    <color name="grey_color">#8A8A8A</color>
 
 </resources>

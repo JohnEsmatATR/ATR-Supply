@@ -8,8 +8,6 @@ import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.view.WindowManager
-import androidx.core.content.ContextCompat
 import com.akhnaton.atrapp.R
 import com.akhnaton.atrapp.databinding.FragmentProfileBinding
 import com.akhnaton.atrapp.shared.BaseFragment
@@ -17,9 +15,8 @@ import com.akhnaton.atrapp.shared.SharedPreferenceHelper
 import com.akhnaton.atrapp.ui.auth.login.LoginActivity
 import com.akhnaton.atrapp.ui.nav.tracking.TrackingFragment
 import java.util.Locale
-import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
-import androidx.core.view.WindowInsetsCompat
+import com.akhnaton.atrapp.ui.nav.profile.support.SupportActivity
 
 class ProfileFragment : BaseFragment(), View.OnClickListener {
 
@@ -66,6 +63,7 @@ class ProfileFragment : BaseFragment(), View.OnClickListener {
         binding.accountLayout.setOnClickListener(this)
         binding.orderLayout.setOnClickListener(this)
         binding.languagesLayout.setOnClickListener(this)
+        binding.supportLayout.setOnClickListener (this)
         binding.privacyLayout.setOnClickListener(this)
         binding.aboutLayout.setOnClickListener(this)
         binding.contactLayout.setOnClickListener(this)
@@ -163,6 +161,9 @@ class ProfileFragment : BaseFragment(), View.OnClickListener {
         binding.imageView10.setImageResource(chevronIcon)
         binding.icWorld.setImageResource(R.drawable.ic_world)
 
+        binding.imageView18.setImageResource(chevronIcon)
+        binding.icSupport.setImageResource(R.drawable.ic_support)
+
         binding.imageView9.setImageResource(chevronIcon)
         binding.icPrivacy.setImageResource(R.drawable.ic_privacy)
 
@@ -183,7 +184,6 @@ class ProfileFragment : BaseFragment(), View.OnClickListener {
         }
 
     }
-
     override fun onClick(v: View) {
         when (v.id) {
             binding.accountLayout.id -> {
@@ -212,7 +212,9 @@ class ProfileFragment : BaseFragment(), View.OnClickListener {
             binding.languagesLayout.id -> {
                 startActivity(Intent(requireContext(), LanguageActivity::class.java))
             }
-
+            binding.supportLayout.id -> {
+                startActivity(Intent(requireContext(), SupportActivity::class.java))
+            }
             binding.privacyLayout.id -> {
                 startActivity(Intent(requireContext(), PrivacyActivity::class.java))
             }

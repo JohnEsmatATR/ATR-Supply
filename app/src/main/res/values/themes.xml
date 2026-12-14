@@ -28,4 +28,14 @@
         <item name="colorAccent">@color/orange</item>
     </style>
 
+    <style name="OutlinedRoundedBox" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.MyApp.TextInputLayout.Rounded</item>
+        <item name="cursorColor">@color/order_details_orange</item>
+        <item name="cursorErrorColor">@android:color/holo_red_dark</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.MyApp.TextInputLayout.Rounded" parent="">
+        <item name="cornerSize">12dp</item>
+    </style>
+
 </resources>

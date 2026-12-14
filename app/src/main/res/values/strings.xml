@@ -251,6 +251,7 @@ In addition to a wide range of other complementary services, that are offered th
     <string name="order_historyy">Order History</string>
     <string name="rate_the_app">Rate the app</string>
     <string name="languages">Languages</string>
+    <string name="support">Support</string>
     <string name="privacy_and_termss">Privacy and Terms</string>
     <string name="about_uss">About us</string>
     <string name="contact_uss">Contact us</string>
@@ -372,7 +373,7 @@ In addition to a wide range of other complementary services, that are offered th
     <string name="total_credit_limit">Total Credit Limit</string>
     <string name="used_credit">Used Credit</string>
     <string name="special_offer">Special Offer</string>
-        <string name="price_without_tax">Without Tax: %s</string>
+    <string name="price_without_tax">Without Tax: %s</string>
 
     <string name="price_without_tax_product_det">Without Tax</string>
 
@@ -444,7 +445,6 @@ In addition to a wide range of other complementary services, that are offered th
     <string name="logout_confirmation">Are you sure you want to logout?</string>
 
 
-
     <string name="invoice_details">Invoice Details</string>
     <string name="delivery_fee">Delivery Fee</string>
     <string name="confirm_checkout">Confirm Checkout</string>
@@ -478,4 +478,21 @@ In addition to a wide range of other complementary services, that are offered th
 
     <string name="unable_to_add_product_to_cart">Unable to add product to cart</string>
 
+
+    <string name="support_center_title">Technical Support Center</string>
+    <string name="support_create_ticket">Create a Support Ticket</string>
+    <string name="support_phone_label">Phone Number</string>
+    <string name="support_phone_hint">Enter your contact phone number</string>
+    <string name="support_cc_label">CC</string>
+    <string name="support_cc_hint">Search by username or email</string>
+    <string name="support_issue_title_label">Issue Title</string>
+    <string name="support_issue_title_hint">Enter a short title</string>
+    <string name="support_issue_description">Describe the issue in detail</string>
+    <string name="support_attachments">Attachments</string>
+    <string name="support_add_attachment">Add attachment (image or document)</string>
+    <string name="support_send_ticket">Submit Report</string>
+    <string name="support_email_label">Email</string>
+    <string name="support_email_hint">Enter your email</string>
+    <string name="support_title_select_hint">Select issue title</string>
+    <string name="support_back">Back</string>
 </resources>

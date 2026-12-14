@@ -66,6 +66,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.exifinterface:exifinterface:1.3.7")
     implementation("com.facebook.shimmer:shimmer:0.5.0")
 
     implementation("androidx.core:core-ktx:1.12.0")

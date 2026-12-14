@@ -9,7 +9,7 @@
     <string name="you_are_not_logged_in">لم تقم بتسجيل دخول بعد</string>
     <string name="get_started">ابدأ الآن</string>
     <string name="welcome_to_atr_app">مرحباً\nبك في تطبيق ATR</string>
-<!--    <string name="welcome">مرحباً</string>-->
+    <!--    <string name="welcome">مرحباً</string>-->
     <string name="please_enter_your_data_to_continue">من فضلك أدخل بياناتك للمتابعة</string>
     <string name="email">البريد الإلكتروني</string>
     <string name="email_or_customer_code">البريد الإلكتروني او كود العميل</string>
@@ -192,6 +192,7 @@
     <string name="order_historyy">سجل الطلبات</string>
     <string name="rate_the_app">قيّم التطبيق</string>
     <string name="languages">اللغات</string>
+    <string name="support">الدعم الفني</string>
     <string name="privacy_and_termss">الخصوصية والشروط</string>
     <string name="about_uss">من نحن</string>
     <string name="contact_uss">اتصل بنا</string>
@@ -415,6 +416,21 @@
     <string name="delete">حذف</string>
 
     <string name="unable_to_add_product_to_cart">لا يمكن اضافة منتج للسلة</string>
-
+    <string name="support_center_title">مركز الدعم الفنى</string>
+    <string name="support_create_ticket">إنشاء تذكرة دعم فنى</string>
+    <string name="support_phone_label">رقم الهاتف</string>
+    <string name="support_phone_hint">ادخل رقم هاتفك للتواصل</string>
+    <string name="support_cc_label">CC</string>
+    <string name="support_cc_hint">ابحث بـ إسم المستخدم او البريد الالكتروني</string>
+    <string name="support_issue_title_label">عنوان المشكلة</string>
+    <string name="support_issue_title_hint">ادخل عنوانا مختصرا</string>
+    <string name="support_issue_description">شرح المشكلة بالتفصيل</string>
+    <string name="support_attachments">المرفقات</string>
+    <string name="support_add_attachment">اضافة مرفق (صورة أو مستند)</string>
+    <string name="support_send_ticket">أرسل البلاغ</string>
+    <string name="support_email_label">البريد الالكتروني</string>
+    <string name="support_email_hint">ادخل بريدك الالكتروني</string>
+    <string name="support_title_select_hint">اختر عنوان المشكلة</string>
+    <string name="support_back">رجوع</string>
 
 </resources>

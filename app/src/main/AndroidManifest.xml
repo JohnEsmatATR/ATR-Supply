@@ -8,10 +8,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
-
-
     <application
-        android:usesCleartextTraffic="true"
         android:name=".AtrApp"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -23,6 +20,7 @@
         android:roundIcon="@mipmap/ic_logo_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ATRAPP"
+        android:usesCleartextTraffic="true"
         tools:targetApi="33">
         <activity
             android:name=".ui.auth.customer_code.login.LoginWithCodeActivity"
@@ -104,8 +102,8 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".ui.nav.home.product.productDetails.ProductDetailsActivity"
-            android:windowSoftInputMode="adjustResize"
-            android:exported="true" />
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".ui.nav.HomeActivity"
             android:exported="false"
@@ -198,6 +196,7 @@
             android:name=".ui.nav.profile.CreditInfoActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -208,6 +207,11 @@
                 android:resource="@xml/file_paths" />
         </provider>
 
-
+        <activity
+            android:name=".ui.nav.profile.support.SupportActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ATRAPP"
+            android:windowSoftInputMode="adjustResize" />
     </application>
+
 </manifest>

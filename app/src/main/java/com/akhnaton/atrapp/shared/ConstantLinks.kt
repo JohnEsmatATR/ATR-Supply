@@ -57,4 +57,6 @@ object ConstantLinks {
     const val VALIDATE_OTP = "User/validate_OTP"
     const val REGISTER_FROM_LINE = "user/register_user_from_lines"
     const val APP_SETTINGS = "home/app_settings"
+    const val GET_SUPPORT_TITLES = "SupplyTicket/GetTitlesList"
+    const val CREATE_SUPPORT_TICKET = "SupplyTicket/CreateTicket"
 }
